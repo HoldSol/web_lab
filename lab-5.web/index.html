@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кофейня «Зерно» — авторский кофе</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Кофейня Зерно — на главную">
+        <span class="logo__mark">З</span>
+        <span class="logo__text">Зерно</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основное меню">
+        <ul>
+          <li><a href="#menu">Меню</a></li>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a href="#order" class="btn btn--outline">Заказать</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Обжарка собственного производства</p>
+          <h1>Кофе, который<br>согревает город</h1>
+          <p class="hero__lead">
+            Свежая обжарка каждую неделю, зерно с ферм Эфиопии и Колумбии.
+            Заходите за чашкой — или забирайте зерно домой.
+          </p>
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+            <a href="#about" class="btn btn--ghost">Наша история</a>
+          </div>
+        </div>
+
+        <figure class="hero__figure">
+          <img src="hero.svg" alt="Чашка свежесваренного кофе с пенкой на деревянном столе" width="480" height="360">
+          <figcaption>Эспрессо из зерна недельной обжарки</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <header class="section__head">
+          <h2>Меню</h2>
+          <p class="section__sub">Классика и сезонные напитки</p>
+        </header>
+
+        <div class="layout layout--with-aside">
+
+          <div class="cards-grid">
+
+            <article class="card">
+              <div class="card__badge">Хит</div>
+              <h3 class="card__title">Эспрессо</h3>
+              <p class="card__desc">Плотный шот на зерне недельной обжарки. Нотки тёмного шоколада.</p>
+              <p class="card__price">120 ₽</p>
+              <button class="btn btn--primary btn--sm" type="button">В корзину</button>
+            </article>
+
+            <article class="card">
+              <h3 class="card__title">Капучино</h3>
+              <p class="card__desc">Мягкая молочная пенка и баланс вкуса. Классика на каждый день.</p>
+              <p class="card__price">180 ₽</p>
+              <button class="btn btn--primary btn--sm" type="button">В корзину</button>
+            </article>
+
+            <article class="card card--accent">
+              <div class="card__badge">Новинка</div>
+              <h3 class="card__title">Флэт уайт с лавандой</h3>
+              <p class="card__desc">Сезонный напиток: нежный сироп лаванды и двойное эспрессо.</p>
+              <p class="card__price">240 ₽</p>
+              <button class="btn btn--primary btn--sm" type="button">В корзину</button>
+            </article>
+
+            <article class="card">
+              <h3 class="card__title">Фильтр V60</h3>
+              <p class="card__desc">Чистый вкус Эфиопии: цитрус, жасмин, лёгкая кислотность.</p>
+              <p class="card__price">220 ₽</p>
+              <button class="btn btn--primary btn--sm" type="button">В корзину</button>
+            </article>
+
+          </div>
+
+          <aside class="sidebar" aria-label="Фильтры меню">
+            <h3 class="sidebar__title">Фильтр</h3>
+
+            <form class="filter-form" action="#" method="get">
+              <fieldset>
+                <legend>Тип напитка</legend>
+                <label class="check" for="f-espresso">
+                  <input type="checkbox" id="f-espresso" name="type" value="espresso" checked>
+                  <span>Эспрессо</span>
+                </label>
+                <label class="check" for="f-milk">
+                  <input type="checkbox" id="f-milk" name="type" value="milk">
+                  <span>С молоком</span>
+                </label>
+                <label class="check" for="f-filter">
+                  <input type="checkbox" id="f-filter" name="type" value="filter">
+                  <span>Фильтр</span>
+                </label>
+              </fieldset>
+
+              <fieldset>
+                <legend>Объём</legend>
+                <label class="check" for="f-size-s">
+                  <input type="radio" id="f-size-s" name="size" value="s" checked>
+                  <span>Маленький</span>
+                </label>
+                <label class="check" for="f-size-m">
+                  <input type="radio" id="f-size-m" name="size" value="m">
+                  <span>Средний</span>
+                </label>
+                <label class="check" for="f-size-l">
+                  <input type="radio" id="f-size-l" name="size" value="l">
+                  <span>Большой</span>
+                </label>
+              </fieldset>
+
+              <button class="btn btn--primary btn--full" type="submit">Применить</button>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="about">
+      <div class="container layout layout--two">
+        <div class="about-text">
+          <h2>О нас</h2>
+          <p>
+            «Зерно» — небольшая обжарка и кофейня в центре города. Мы работаем
+            напрямую с фермерами и обжариваем небольшими партиями, чтобы каждая
+            чашка была свежей.
+          </p>
+          <p>
+            Открылись в <time datetime="2019-09-01">сентябре 2019 года</time>
+            и с тех пор стали точкой притяжения для любителей кофе.
+          </p>
+          <ul class="facts">
+            <li><strong>12</strong> сортов зерна</li>
+            <li><strong>8</strong> лет опыта</li>
+            <li><strong>4.9</strong> средняя оценка</li>
+          </ul>
+        </div>
+
+        <figure class="about-figure">
+          <img src="hero.svg" alt="Обжарка кофейных зёрен в роастере" width="420" height="320">
+          <figcaption>Обжарка на месте, партиями по 6 кг</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <header class="section__head">
+          <h2>Отзывы</h2>
+          <p class="section__sub">Что говорят гости</p>
+        </header>
+
+        <div class="cards-grid cards-grid--3">
+          <article class="card">
+            <p class="review-text">«Лучший флэт уайт в городе. Прихожу каждое утро перед работой».</p>
+            <footer class="review-meta">
+              <span class="review-author">Анна К.</span>
+              <time datetime="2024-11-12">12 ноября 2024</time>
+            </footer>
+          </article>
+
+          <article class="card">
+            <p class="review-text">«Беру зерно домой — обжарка всегда свежая, аромат потрясающий».</p>
+            <footer class="review-meta">
+              <span class="review-author">Дмитрий С.</span>
+              <time datetime="2024-10-03">3 октября 2024</time>
+            </footer>
+          </article>
+
+          <article class="card">
+            <p class="review-text">«Уютно, быстро, вежливо. Идеальное место для встречи».</p>
+            <footer class="review-meta">
+              <span class="review-author">Мария Л.</span>
+              <time datetime="2024-09-21">21 сентября 2024</time>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cta" id="order">
+      <div class="container cta">
+        <h2>Забрать зерно домой</h2>
+        <p>Оставьте почту — пришлём каталог свежей обжарки и промокод на первый заказ.</p>
+
+        <form class="subscribe" action="#" method="post">
+          <label for="email" class="visually-hidden">Ваш e-mail</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <button class="btn btn--primary" type="submit">Подписаться</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>Кофейня «Зерно»</h3>
+        <address>
+          г. Москва, ул. Примерная, 12<br>
+          <a href="tel:+74951234567">+7 (495) 123-45-67</a><br>
+          <a href="mailto:hello@zerno.example">hello@zerno.example</a>
+        </address>
+      </div>
+
+      <div class="footer-col">
+        <h3>Режим работы</h3>
+        <ul class="footer-list">
+          <li>Пн–Пт: 8:00–22:00</li>
+          <li>Сб–Вс: 9:00–23:00</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Соцсети</h3>
+        <ul class="footer-list">
+          <li><a href="#" class="footer-link">Telegram</a></li>
+          <li><a href="#" class="footer-link">VK</a></li>
+          <li><a href="#" class="footer-link">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-copy">© 2025 Кофейня «Зерно». Учебный проект.</p>
+  </footer>
+
+</body>
+</html>
